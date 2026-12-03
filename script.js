@@ -1,38 +1,26 @@
-// Set current year in footer
-document.getElementById("year").textContent = new Date().getFullYear();
+// 1. Dynamic Cursor Spotlight Effect
+document.addEventListener('mousemove', (e) => {
+  const x = (e.clientX / window.innerWidth) * 100;
+  const y = (e.clientY / window.innerHeight) * 100;
+  
+  document.documentElement.style.setProperty('--mouse-x', `${x}%`);
+  document.documentElement.style.setProperty('--mouse-y', `${y}%`);
+});
 
-// Theme toggle (defaults to moody dark green)
-const themeToggle = document.getElementById("theme-toggle");
-const body = document.body;
+// 2. Optional Light/Dark Mode Toggle
+const themeToggleBtn = document.getElementById('theme-toggle');
 
-if (localStorage.getItem("theme") === "light") {
-  body.classList.add("light-mode");
-  themeToggle.textContent = "🌙";
-} else {
-  themeToggle.textContent = "☀️";
+if (themeToggleBtn) {
+  themeToggleBtn.addEventListener('click', () => {
+    document.body.classList.toggle('light-mode');
+    
+    // Save preference to localStorage
+    const isLight = document.body.classList.contains('light-mode');
+    localStorage.setItem('theme', isLight ? 'light' : 'dark');
+  });
 }
 
-themeToggle.addEventListener("click", () => {
-  body.classList.toggle("light-mode");
-  const isLight = body.classList.contains("light-mode");
-  themeToggle.textContent = isLight ? "🌙" : "☀️";
-  localStorage.setItem("theme", isLight ? "light" : "dark");
-});
-
-// Subtle interactive ambient glow following the cursor
-document.addEventListener("mousemove", (e) => {
-  body.style.setProperty("--mouse-x", `${e.clientX}px`);
-  body.style.setProperty("--mouse-y", `${e.clientY}px`);
-});
-
-// Contact form submission handler
-const contactForm = document.getElementById("contact-form");
-const formStatus = document.getElementById("form-status");
-
-contactForm.addEventListener("submit", (e) => {
-  e.preventDefault();
-  const name = document.getElementById("name").value.trim();
-  
-  formStatus.textContent = `Thanks, ${name}! Your message has been received.`;
-  contactForm.reset();
-});
+// Load saved theme on page visit
+if (localStorage.getItem('theme') === 'light') {
+  document.body.classList.add('light-mode');
+}
