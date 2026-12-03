@@ -71,7 +71,7 @@ body {
 }
 
 .eyebrow {
-  color: #7da376;
+  color: #d4b475;
   font-size: 0.85rem;
   font-weight: 600;
   text-transform: uppercase;
@@ -115,12 +115,13 @@ body {
 }
 
 .btn.primary {
-  background-color: #7da376;
-  color: #0f1610;
+ background: linear-gradient(135deg, #8ab882 0%, #689461 100%);
+  color: #0c120d;
+  box-shadow: 0 4px 15px rgba(125, 163, 118, 0.25);
 }
 
 .btn.primary:hover {
-  background-color: #8fb688;
+ box-shadow: 0 6px 20px rgba(138, 184, 130, 0.4);
 }
 
 .btn.secondary {
@@ -151,16 +152,17 @@ body {
 }
 
 .card {
-  background: rgba(30, 43, 32, 0.55);
-  border: 1px solid rgba(125, 163, 118, 0.18);
-  border-radius: 12px;
-  padding: 1.75rem;
-  transition: transform 0.25s ease, border-color 0.25s ease;
+  background: rgba(26, 38, 28, 0.65);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(125, 163, 118, 0.15);
+  border-top: 1px solid rgba(180, 215, 173, 0.3); /* Top light catch */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
 }
 
 .project-card:hover {
-  transform: translateY(-4px);
-  border-color: rgba(125, 163, 118, 0.45);
+ transform: translateY(-5px);
+  border-color: rgba(212, 180, 117, 0.45); /* Warm gold glow on hover */
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.45);
 }
 
 .card h3 {
@@ -274,17 +276,4 @@ body {
   color: #d9be89;
   border-color: rgba(200, 169, 110, 0.35);
   /* Upgrade your primary button and eyebrow text */
-.eyebrow {
-  color: #d4b475; /* Warm brass accent */
-}
-
-.btn.primary {
-  background: linear-gradient(135deg, #8ab882 0%, #689461 100%);
-  color: #0c120d;
-  box-shadow: 0 4px 15px rgba(125, 163, 118, 0.25);
-}
-
-.btn.primary:hover {
-  box-shadow: 0 6px 20px rgba(138, 184, 130, 0.4);
-}
 }
