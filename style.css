@@ -1,4 +1,5 @@
 :root {
+  :root {
   /* Moody Dark Green (Default) */
   --bg-color: #06120d;
   --surface: rgba(13, 31, 24, 0.85);
@@ -13,19 +14,28 @@
   --glow: rgba(52, 211, 153, 0.08);
 }
 
-/* Soft Sage Light Mode */
+/* Soft Botanical Sage Light Mode */
 body.light-mode {
-  --bg-color: #eef5f1;
-  --surface: rgba(255, 255, 255, 0.92);
-  --surface-alt: #f5faf7;
-  --border: #c5dcd0;
-  --text-main: #0c2419;
-  --text-muted: #466656;
+  --bg-color: #e6efe9;
+  --surface: rgba(255, 255, 255, 0.78);
+  --surface-alt: rgba(244, 249, 246, 0.9);
+  --border: #bfd6c8;
+  --text-main: #0c261a;
+  --text-muted: #3e5e4e;
   --accent: #059669;
   --accent-hover: #047857;
   --btn-text: #ffffff;
-  --badge-bg: rgba(5, 150, 105, 0.12);
-  --glow: rgba(5, 150, 105, 0.06);
+  --badge-bg: rgba(5, 150, 105, 0.14);
+  --glow: rgba(16, 185, 129, 0.12);
+
+  /* Layered Botanical Ambient Background for Light Mode */
+  background-color: var(--bg-color);
+  background-image: 
+    radial-gradient(650px circle at var(--mouse-x, 50%) var(--mouse-y, 20%), var(--glow), transparent 80%),
+    radial-gradient(circle at 85% 12%, rgba(52, 211, 153, 0.16), transparent 45%),
+    radial-gradient(circle at 12% 88%, rgba(5, 150, 105, 0.12), transparent 50%),
+    linear-gradient(135deg, #e4efe8 0%, #f1f7f3 50%, #dfece4 100%);
+}
 }
 
 * {
