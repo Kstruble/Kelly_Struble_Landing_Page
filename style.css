@@ -124,3 +124,55 @@
 .cert-link:hover {
   text-decoration: underline;
 }
+/* Skills & Certifications Add-on */
+.tag-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.75rem;
+}
+
+.subsection-heading {
+  margin: 2.5rem 0 1rem;
+  font-size: 1.25rem;
+}
+
+.cert-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.cert-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: rgba(128, 128, 128, 0.15);
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.cert-info h4 {
+  margin: 0 0 0.25rem;
+}
+
+.cert-issuer {
+  margin: 0 0 0.5rem;
+  font-size: 0.875rem;
+  opacity: 0.75;
+}
+
+.cert-link {
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+  color: inherit;
+  border-bottom: 1px solid currentColor;
+}
+
+.cert-link:hover {
+  opacity: 0.8;
+}
