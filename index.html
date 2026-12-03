@@ -7,90 +7,102 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- Floating Navigation -->
-  <nav class="navbar">
-    <div class="logo">KS<span>.</span></div>
-    <ul class="nav-links">
-      <li><a href="#home">Home</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </nav>
-
-  <!-- Hero Section -->
-  <header id="home" class="hero">
-    <div class="hero-content reveal">
-      <p class="eyebrow">IT & Systems Portfolio</p>
-      <h1>Building reliable systems with clean, modern design.</h1>
-      <p class="subtitle">
-        Focused on infrastructure, automation, and user-centric web experiences.
-      </p>
-      <div class="hero-buttons">
-        <a href="#projects" class="btn primary">View Work</a>
-        <a href="#contact" class="btn secondary">Get in Touch</a>
-      </div>
-    </div>
-  </header>
-
-  <!-- Projects Section -->
-  <main>
-    <section id="projects" class="section">
-      <h2 class="section-title reveal">Featured Projects</h2>
-      <div class="grid">
-        <article class="card reveal">
-          <span class="tag">Infrastructure</span>
-          <h3>Automated Server Monitor</h3>
-          <p>Lightweight Python and bash scripting solution for tracking uptime and alerting on system anomalies.</p>
-          <a href="#" class="card-link">Explore Project →</a>
-        </article>
-
-        <article class="card reveal">
-          <span class="tag">Web Development</span>
-          <h3>Internal Helpdesk Portal</h3>
-          <p>Streamlined ticketing interface designed to reduce resolution times and organize IT documentation.</p>
-          <a href="#" class="card-link">Explore Project →</a>
-        </article>
-
-        <article class="card reveal">
-          <span class="tag">Security</span>
-          <h3>Network Audit Dashboard</h3>
-          <p>Visual overview of local subnet traffic, open ports, and automated vulnerability scanning reports.</p>
-          <a href="#" class="card-link">Explore Project →</a>
-        </article>
-      </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="section">
-      <div class="about-box reveal">
-        <h2 class="section-title">About Me</h2>
-        <p>
-          I specialize in bridging the gap between complex IT operations and intuitive front-end interfaces. Whether configuring networks, automating workflows, or building landing pages, I focus on clarity, security, and maintainability.
-        </p>
-        <div class="skills-list">
-          <span>Linux / Bash</span>
-          <span>Networking</span>
-          <span>HTML / CSS / JS</span>
-          <span>Python</span>
-          <span>Cloud Infrastructure</span>
+  <div class="dashboard">
+    <!-- Left Sidebar: Always Visible Profile & Quick Contact -->
+    <aside class="sidebar">
+      <div class="profile-header">
+        <div class="top-row">
+          <span class="status-badge">Available for IT Roles</span>
+          <button id="theme-toggle" aria-label="Toggle Green Shade">🌙</button>
         </div>
+        <h1>Kelly Struble</h1>
+        <p class="role">IT &amp; Systems Specialist</p>
+        <p class="bio">
+          Bridging reliable IT infrastructure and clean front-end web design. Focused on automation, networking, and user-friendly tools.
+        </p>
       </div>
-    </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="section contact-section">
-      <div class="reveal">
-        <h2 class="section-title">Let's Connect</h2>
-        <p>Interested in collaborating or discussing IT opportunities?</p>
-        <a href="mailto:hello@example.com" class="btn primary">Say Hello</a>
+      <!-- Compact Contact Box inside Sidebar -->
+      <div class="sidebar-contact">
+        <h3>Quick Message</h3>
+        <form id="contact-form">
+          <input type="text" id="name" placeholder="Your Name" required />
+          <input type="email" id="email" placeholder="Your Email" required />
+          <textarea id="message" rows="3" placeholder="How can I help?" required></textarea>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+        <p id="form-status" class="status-msg"></p>
       </div>
-    </section>
-  </main>
 
-  <footer>
-    <p>© 2026 Kelly Struble. Built with HTML, CSS & JavaScript.</p>
-  </footer>
+      <footer class="sidebar-footer">
+        <p>© <span id="year"></span> Kelly Struble</p>
+      </footer>
+    </aside>
+
+    <!-- Right Main Panel: Easy-to-Scan Cards -->
+    <main class="main-panel">
+      <!-- Quick Navigation Tabs -->
+      <nav class="quick-nav">
+        <a href="#skills">Core Skills</a>
+        <a href="#projects">Featured Projects</a>
+      </nav>
+
+      <!-- Skills Section -->
+      <section id="skills" class="panel-section">
+        <h2>Core Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-card">Linux &amp; Bash</div>
+          <div class="skill-card">Networking &amp; Security</div>
+          <div class="skill-card">HTML / CSS / JS</div>
+          <div class="skill-card">Python Scripting</div>
+          <div class="skill-card">Cloud Infrastructure</div>
+          <div class="skill-card">IT Support &amp; Docs</div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects" class="panel-section">
+        <h2>Featured Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div>
+              <span class="tag">Infrastructure</span>
+              <h3>Automated Server Monitor</h3>
+              <p>Lightweight Python and bash solution for tracking uptime and alerting on system anomalies.</p>
+            </div>
+            <a href="#" class="project-link">View Code →</a>
+          </article>
+
+          <article class="project-card">
+            <div>
+              <span class="tag">Web App</span>
+              <h3>Internal Helpdesk Portal</h3>
+              <p>Streamlined ticketing interface designed to reduce resolution times and organize IT documentation.</p>
+            </div>
+            <a href="#" class="project-link">View Code →</a>
+          </article>
+
+          <article class="project-card">
+            <div>
+              <span class="tag">Security</span>
+              <h3>Network Audit Dashboard</h3>
+              <p>Visual overview of local subnet traffic, open ports, and automated vulnerability scanning reports.</p>
+            </div>
+            <a href="#" class="project-link">View Code →</a>
+          </article>
+
+          <article class="project-card">
+            <div>
+              <span class="tag">Portfolio</span>
+              <h3>Moody Green Landing Page</h3>
+              <p>Responsive personal IT portfolio built with custom CSS variables and interactive JavaScript.</p>
+            </div>
+            <a href="#" class="project-link">View Code →</a>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
 
   <script src="script.js"></script>
 </body>
