@@ -13,19 +13,27 @@
   --glow: rgba(52, 211, 153, 0.1);
 }
 
-/* Richer Botanical Sage Light Mode */
+/* Sage Green Background + Warm Cream Sections in Light Mode */
 body.light-mode {
   --bg-color: #d6e8de;
-  --surface: rgba(242, 250, 245, 0.86);
-  --surface-alt: rgba(226, 241, 233, 0.92);
-  --border: #9ec4b0;
-  --text-main: #092216;
-  --text-muted: #2f5442;
+  --surface: rgba(251, 248, 241, 0.94);     /* Warm Cream Main Cards */
+  --surface-alt: rgba(244, 239, 228, 0.96); /* Soft Alabaster Inner Cards & Inputs */
+  --border: #c5cbb8;                        /* Muted Sage-Cream Border */
+  --text-main: #10261b;
+  --text-muted: #455c4f;
   --accent: #047857;
   --accent-hover: #065f46;
   --btn-text: #ffffff;
-  --badge-bg: rgba(4, 120, 87, 0.16);
-  --glow: rgba(16, 185, 129, 0.18);
+  --badge-bg: rgba(4, 120, 87, 0.14);
+  --glow: rgba(16, 185, 129, 0.16);
+
+  background-color: var(--bg-color);
+  background-image: 
+    radial-gradient(650px circle at var(--mouse-x, 50%) var(--mouse-y, 20%), var(--glow), transparent 80%),
+    radial-gradient(circle at 85% 12%, rgba(52, 211, 153, 0.22), transparent 45%),
+    radial-gradient(circle at 12% 88%, rgba(5, 150, 105, 0.16), transparent 50%),
+    linear-gradient(135deg, #cde3d7 0%, #e1f0e8 50%, #c6dfd1 100%);
+}
 
   background-color: var(--bg-color);
   background-image: 
