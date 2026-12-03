@@ -1,20 +1,28 @@
 // Set current year in footer
 document.getElementById("year").textContent = new Date().getFullYear();
 
-// Dark mode toggle with localStorage persistence
+// Theme toggle (defaults to moody dark green)
 const themeToggle = document.getElementById("theme-toggle");
 const body = document.body;
 
-if (localStorage.getItem("theme") === "dark") {
-  body.classList.add("dark-mode");
+if (localStorage.getItem("theme") === "light") {
+  body.classList.add("light-mode");
+  themeToggle.textContent = "🌙";
+} else {
   themeToggle.textContent = "☀️";
 }
 
 themeToggle.addEventListener("click", () => {
-  body.classList.toggle("dark-mode");
-  const isDark = body.classList.contains("dark-mode");
-  themeToggle.textContent = isDark ? "☀️" : "🌙";
-  localStorage.setItem("theme", isDark ? "dark" : "light");
+  body.classList.toggle("light-mode");
+  const isLight = body.classList.contains("light-mode");
+  themeToggle.textContent = isLight ? "🌙" : "☀️";
+  localStorage.setItem("theme", isLight ? "light" : "dark");
+});
+
+// Subtle interactive ambient glow following the cursor
+document.addEventListener("mousemove", (e) => {
+  body.style.setProperty("--mouse-x", `${e.clientX}px`);
+  body.style.setProperty("--mouse-y", `${e.clientY}px`);
 });
 
 // Contact form submission handler
