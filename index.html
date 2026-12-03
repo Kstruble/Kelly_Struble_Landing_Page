@@ -1,81 +1,78 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portfolio</title>
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
+<!-- Update your navbar links to include Skills -->
+  <nav class="nav-links">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
 
-  <header class="navbar">
-    <div class="container nav-content">
-      <a href="#" class="logo">YourName</a>
-      <nav class="nav-links">
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </div>
-  </header>
-
-  <main class="container">
-    <!-- Hero Section -->
-    <section class="hero">
-      <p class="eyebrow">IT &amp; Systems Portfolio</p>
-      <h1>Building reliable systems with clean design.</h1>
-      <p class="subtitle">
-        A brief one- or two-sentence introduction about what you specialize in and what you enjoy solving.
-      </p>
-      <div class="hero-actions">
-        <a href="#projects" class="btn primary">View Work</a>
-        <a href="#contact" class="btn secondary">Get in Touch</a>
-      </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="section">
-      <h2>About</h2>
+  <!-- Place this section right after #about -->
+  <section id="skills" class="section">
+    <h2>Skills &amp; Certifications</h2>
+    
+    <div class="grid">
+      <!-- Technical Skills Card -->
       <div class="card">
-        <p>
-          Share a concise overview of your background, technical focus, or current certifications and goals. Keep it focused and easy to scan.
-        </p>
+        <h3>Core Technologies</h3>
+        <div class="skill-group">
+          <span class="skill-label">Systems &amp; Cloud</span>
+          <div class="tag-list">
+            <span class="tag">Linux (Ubuntu / RHEL)</span>
+            <span class="tag">Windows Server</span>
+            <span class="tag">AWS</span>
+            <span class="tag">Docker</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <span class="skill-label">Networking &amp; Security</span>
+          <div class="tag-list">
+            <span class="tag">TCP/IP &amp; DNS</span>
+            <span class="tag">VLANs &amp; VPNs</span>
+            <span class="tag">Firewalls</span>
+            <span class="tag">Wireshark</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <span class="skill-label">Scripting &amp; Web</span>
+          <div class="tag-list">
+            <span class="tag">Python</span>
+            <span class="tag">Bash</span>
+            <span class="tag">PowerShell</span>
+            <span class="tag">HTML / CSS</span>
+          </div>
+        </div>
       </div>
-    </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="section">
-      <h2>Featured Projects</h2>
-      <div class="grid">
-        <article class="card project-card">
-          <h3>Project One</h3>
-          <p>Short summary of the problem solved, tools used, and the outcome.</p>
-          <span class="tag">Networking</span>
-          <span class="tag">Linux</span>
-        </article>
+      <!-- Certifications Card -->
+      <div class="card">
+        <h3>IT Certifications</h3>
+        <ul class="cert-list">
+          <li class="cert-item">
+            <div class="cert-info">
+              <strong>CompTIA Security+</strong>
+              <span>CompTIA &bull; Issued 2026</span>
+            </div>
+            <span class="cert-badge">Verified</span>
+          </li>
 
-        <article class="card project-card">
-          <h3>Project Two</h3>
-          <p>Short summary of the problem solved, tools used, and the outcome.</p>
-          <span class="tag">Automation</span>
-          <span class="tag">Python</span>
-        </article>
+          <li class="cert-item">
+            <div class="cert-info">
+              <strong>CompTIA Network+</strong>
+              <span>CompTIA &bull; Issued 2025</span>
+            </div>
+            <span class="cert-badge">Verified</span>
+          </li>
+
+          <li class="cert-item">
+            <div class="cert-info">
+              <strong>AWS Certified Cloud Practitioner</strong>
+              <span>Amazon Web Services &bull; In Progress</span>
+            </div>
+            <span class="cert-badge pending">In Progress</span>
+          </li>
+        </ul>
       </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="section">
-      <h2>Contact</h2>
-      <div class="card contact-card">
-        <p>Interested in connecting or collaborating? Reach out anytime.</p>
-        <a href="mailto:you@example.com" class="btn primary">Send an Email</a>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <p>&copy; 2026 YourName</p>
-  </footer>
-
-</body>
-</html>
+    </div>
+  </section>
