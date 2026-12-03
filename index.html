@@ -3,107 +3,79 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kelly Struble | IT Portfolio</title>
+  <title>Portfolio</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="dashboard">
-    <!-- Left Sidebar: Always Visible Profile & Quick Contact -->
-    <aside class="sidebar">
-      <div class="profile-header">
-        <div class="top-row">
-          <span class="status-badge">Available for IT Roles</span>
-          <button id="theme-toggle" aria-label="Toggle Green Shade">🌙</button>
-        </div>
-        <h1>Kelly Struble</h1>
-        <p class="role">IT &amp; Systems Specialist</p>
-        <p class="bio">
-          Bridging reliable IT infrastructure and clean front-end web design. Focused on automation, networking, and user-friendly tools.
+
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">YourName</a>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero Section -->
+    <section class="hero">
+      <p class="eyebrow">IT &amp; Systems Portfolio</p>
+      <h1>Building reliable systems with clean design.</h1>
+      <p class="subtitle">
+        A brief one- or two-sentence introduction about what you specialize in and what you enjoy solving.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn primary">View Work</a>
+        <a href="#contact" class="btn secondary">Get in Touch</a>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <h2>About</h2>
+      <div class="card">
+        <p>
+          Share a concise overview of your background, technical focus, or current certifications and goals. Keep it focused and easy to scan.
         </p>
       </div>
+    </section>
 
-      <!-- Compact Contact Box inside Sidebar -->
-      <div class="sidebar-contact">
-        <h3>Quick Message</h3>
-        <form id="contact-form">
-          <input type="text" id="name" placeholder="Your Name" required />
-          <input type="email" id="email" placeholder="Your Email" required />
-          <textarea id="message" rows="3" placeholder="How can I help?" required></textarea>
-          <button type="submit" class="btn">Send Message</button>
-        </form>
-        <p id="form-status" class="status-msg"></p>
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <h2>Featured Projects</h2>
+      <div class="grid">
+        <article class="card project-card">
+          <h3>Project One</h3>
+          <p>Short summary of the problem solved, tools used, and the outcome.</p>
+          <span class="tag">Networking</span>
+          <span class="tag">Linux</span>
+        </article>
+
+        <article class="card project-card">
+          <h3>Project Two</h3>
+          <p>Short summary of the problem solved, tools used, and the outcome.</p>
+          <span class="tag">Automation</span>
+          <span class="tag">Python</span>
+        </article>
       </div>
+    </section>
 
-      <footer class="sidebar-footer">
-        <p>© <span id="year"></span> Kelly Struble</p>
-      </footer>
-    </aside>
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <div class="card contact-card">
+        <p>Interested in connecting or collaborating? Reach out anytime.</p>
+        <a href="mailto:you@example.com" class="btn primary">Send an Email</a>
+      </div>
+    </section>
+  </main>
 
-    <!-- Right Main Panel: Easy-to-Scan Cards -->
-    <main class="main-panel">
-      <!-- Quick Navigation Tabs -->
-      <nav class="quick-nav">
-        <a href="#skills">Core Skills</a>
-        <a href="#projects">Featured Projects</a>
-      </nav>
+  <footer class="footer">
+    <p>&copy; 2026 YourName</p>
+  </footer>
 
-      <!-- Skills Section -->
-      <section id="skills" class="panel-section">
-        <h2>Core Skills</h2>
-        <div class="skills-grid">
-          <div class="skill-card">Linux &amp; Bash</div>
-          <div class="skill-card">Networking &amp; Security</div>
-          <div class="skill-card">HTML / CSS / JS</div>
-          <div class="skill-card">Python Scripting</div>
-          <div class="skill-card">Cloud Infrastructure</div>
-          <div class="skill-card">IT Support &amp; Docs</div>
-        </div>
-      </section>
-
-      <!-- Projects Section -->
-      <section id="projects" class="panel-section">
-        <h2>Featured Projects</h2>
-        <div class="projects-grid">
-          <article class="project-card">
-            <div>
-              <span class="tag">Infrastructure</span>
-              <h3>Automated Server Monitor</h3>
-              <p>Lightweight Python and bash solution for tracking uptime and alerting on system anomalies.</p>
-            </div>
-            <a href="#" class="project-link">View Code →</a>
-          </article>
-
-          <article class="project-card">
-            <div>
-              <span class="tag">Web App</span>
-              <h3>Internal Helpdesk Portal</h3>
-              <p>Streamlined ticketing interface designed to reduce resolution times and organize IT documentation.</p>
-            </div>
-            <a href="#" class="project-link">View Code →</a>
-          </article>
-
-          <article class="project-card">
-            <div>
-              <span class="tag">Security</span>
-              <h3>Network Audit Dashboard</h3>
-              <p>Visual overview of local subnet traffic, open ports, and automated vulnerability scanning reports.</p>
-            </div>
-            <a href="#" class="project-link">View Code →</a>
-          </article>
-
-          <article class="project-card">
-            <div>
-              <span class="tag">Portfolio</span>
-              <h3>Moody Green Landing Page</h3>
-              <p>Responsive personal IT portfolio built with custom CSS variables and interactive JavaScript.</p>
-            </div>
-            <a href="#" class="project-link">View Code →</a>
-          </article>
-        </div>
-      </section>
-    </main>
-  </div>
-
-  <script src="script.js"></script>
 </body>
 </html>
