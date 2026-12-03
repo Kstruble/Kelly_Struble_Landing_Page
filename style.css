@@ -17,8 +17,11 @@ body {
     linear-gradient(160deg, #1b261c 0%, #0f1610 100%);
   background-attachment: fixed;
   color: #e6ede6;
-  font-family: system-ui, -apple-system, sans-serif;
+  font-family: 'Inter', sans-serif;
   line-height: 1.65;
+  h1, h2, h3, .logo {
+  font-family: 'Space Grotesk', sans-serif;
+  letter-spacing: -0.02em;
 }
 
 /* Centered Flowing Container */
