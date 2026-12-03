@@ -192,4 +192,85 @@ body {
   padding: 3rem 1rem;
   color: #788a78;
   font-size: 0.85rem;
+  /* Skills Grouping */
+.skill-group {
+  margin-bottom: 1.25rem;
+}
+
+.skill-group:last-child {
+  margin-bottom: 0;
+}
+
+.skill-label {
+  display: block;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #8ea38e;
+  margin-bottom: 0.45rem;
+}
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+/* Remove extra margins from .tag when inside .tag-list */
+.tag-list .tag {
+  margin: 0;
+}
+
+/* Certifications List */
+.cert-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.cert-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid rgba(125, 163, 118, 0.14);
+}
+
+.cert-item:first-child {
+  padding-top: 0.25rem;
+}
+
+.cert-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.cert-info strong {
+  display: block;
+  color: #f2f6f2;
+  font-size: 0.98rem;
+}
+
+.cert-info span {
+  font-size: 0.82rem;
+  color: #9cb09c;
+}
+
+/* Status Badges */
+.cert-badge {
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 0.25rem 0.6rem;
+  border-radius: 6px;
+  white-space: nowrap;
+  background: rgba(125, 163, 118, 0.2);
+  color: #a9d1a2;
+  border: 1px solid rgba(125, 163, 118, 0.35);
+}
+
+.cert-badge.pending {
+  background: rgba(200, 169, 110, 0.14);
+  color: #d9be89;
+  border-color: rgba(200, 169, 110, 0.35);
 }
