@@ -13,11 +13,11 @@
   --glow: rgba(52, 211, 153, 0.1);
 }
 
-/* Sage Green Background + Rich Warm Cream Sections in Light Mode */
+/* Light Mode: Sage Green Backdrop + Warm Cream Bento Grid & Split Sidebar */
 body.light-mode {
-  --bg-color: #cfe3d8;
-  --surface: #f7f1e3;       /* Rich Warm Cream Main Panels */
-  --surface-alt: #ede4d0;   /* Deeper Cream Inner Cards & Inputs */
+  --bg-color: #d2e4da;
+  --surface: #f7f1e3;       /* Warm Cream for Sidebar, Quick Nav & Main Bento Panels */
+  --surface-alt: #ede3cf;   /* Deeper Cream for Skill Pills, Project Cards & Inputs */
   --border: #c4bba6;        /* Warm Taupe-Sage Border */
   --text-main: #10261b;
   --text-muted: #455c4f;
@@ -35,11 +35,24 @@ body.light-mode {
     linear-gradient(135deg, #c6ded1 0%, #dcece3 50%, #bfd9cb 100%);
 }
 
-/* Soft depth shadows on cream cards in light mode */
+/* Force Split Sidebar & Bento Grid Panels to use Warm Cream in Light Mode */
 body.light-mode .sidebar,
 body.light-mode .quick-nav,
 body.light-mode .panel-section {
+  background: #f7f1e3 !important;
+  border-color: #c4bba6 !important;
   box-shadow: 0 8px 24px rgba(16, 38, 27, 0.08);
+}
+
+/* Inner Bento Cards & Form Inputs in Deeper Cream */
+body.light-mode .skill-card,
+body.light-mode .project-card,
+body.light-mode #theme-toggle,
+body.light-mode #contact-form input,
+body.light-mode #contact-form textarea {
+  background: #ede3cf !important;
+  border-color: #c4bba6 !important;
+}
 }
 }
 
