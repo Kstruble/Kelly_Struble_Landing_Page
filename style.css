@@ -13,20 +13,27 @@
   --glow: rgba(52, 211, 153, 0.1);
 }
 
-/* Soft Botanical Sage Light Mode — 2 Shades Lighter */
+/* Richer Botanical Sage Light Mode */
 body.light-mode {
-  --bg-color: #f3f8f5;
-  --surface: rgba(255, 255, 255, 0.88);
-  --surface-alt: rgba(248, 252, 249, 0.95);
-  --border: #cfe3d7;
-  --text-main: #0c261a;
-  --text-muted: #3e5e4e;
-  --accent: #059669;
-  --accent-hover: #047857;
+  --bg-color: #d6e8de;
+  --surface: rgba(242, 250, 245, 0.86);
+  --surface-alt: rgba(226, 241, 233, 0.92);
+  --border: #9ec4b0;
+  --text-main: #092216;
+  --text-muted: #2f5442;
+  --accent: #047857;
+  --accent-hover: #065f46;
   --btn-text: #ffffff;
-  --badge-bg: rgba(5, 150, 105, 0.14);
-  --glow: rgba(16, 185, 129, 0.12);
+  --badge-bg: rgba(4, 120, 87, 0.16);
+  --glow: rgba(16, 185, 129, 0.18);
 
+  background-color: var(--bg-color);
+  background-image: 
+    radial-gradient(650px circle at var(--mouse-x, 50%) var(--mouse-y, 20%), var(--glow), transparent 80%),
+    radial-gradient(circle at 85% 12%, rgba(52, 211, 153, 0.24), transparent 45%),
+    radial-gradient(circle at 12% 88%, rgba(5, 150, 105, 0.18), transparent 50%),
+    linear-gradient(135deg, #cde3d7 0%, #e1f0e8 50%, #c6dfd1 100%);
+}
   background-color: var(--bg-color);
   background-image: 
     radial-gradient(650px circle at var(--mouse-x, 50%) var(--mouse-y, 20%), var(--glow), transparent 80%),
