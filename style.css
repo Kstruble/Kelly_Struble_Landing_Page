@@ -1,38 +1,41 @@
 :root {
-  /* Moody Dark Green — 2 Shades Lighter (#06120d -> #0e241b) */
-  --bg-color: #0e241b;
-  --surface: rgba(21, 48, 37, 0.85);
-  --surface-alt: rgba(14, 34, 26, 0.85);
-  --border: #265441;
-  --text-main: #edf5f0;
-  --text-muted: #a3c2b3;
+ :root {
+  /* Moody Dark Green (Default) */
+  --bg-color: #06120d;
+  --surface: rgba(13, 31, 24, 0.85);
+  --surface-alt: rgba(7, 20, 15, 0.8);
+  --border: #19382b;
+  --text-main: #e6efe9;
+  --text-muted: #94b0a2;
   --accent: #34d399;
   --accent-hover: #6ee7b7;
   --btn-text: #042419;
-  --badge-bg: rgba(52, 211, 153, 0.14);
-  --glow: rgba(52, 211, 153, 0.1);
+  --badge-bg: rgba(52, 211, 153, 0.12);
+  --glow: rgba(52, 211, 153, 0.08);
 }
 
-/* Light Mode: Sage Green Backdrop + Warm Cream Bento Grid & Split Sidebar */
+/* Soft Botanical Sage Light Mode */
 body.light-mode {
-  --bg-color: #d2e4da;
-  --surface: #f7f1e3;       /* Warm Cream for Sidebar, Quick Nav & Main Bento Panels */
-  --surface-alt: #ede3cf;   /* Deeper Cream for Skill Pills, Project Cards & Inputs */
-  --border: #c4bba6;        /* Warm Taupe-Sage Border */
-  --text-main: #10261b;
-  --text-muted: #455c4f;
-  --accent: #047857;
-  --accent-hover: #065f46;
+  --bg-color: #e6efe9;
+  --surface: rgba(255, 255, 255, 0.78);
+  --surface-alt: rgba(244, 249, 246, 0.9);
+  --border: #bfd6c8;
+  --text-main: #0c261a;
+  --text-muted: #3e5e4e;
+  --accent: #059669;
+  --accent-hover: #047857;
   --btn-text: #ffffff;
-  --badge-bg: rgba(4, 120, 87, 0.14);
-  --glow: rgba(16, 185, 129, 0.16);
+  --badge-bg: rgba(5, 150, 105, 0.14);
+  --glow: rgba(16, 185, 129, 0.12);
 
+  /* Layered Botanical Ambient Background for Light Mode */
   background-color: var(--bg-color);
   background-image: 
     radial-gradient(650px circle at var(--mouse-x, 50%) var(--mouse-y, 20%), var(--glow), transparent 80%),
-    radial-gradient(circle at 85% 12%, rgba(52, 211, 153, 0.22), transparent 45%),
-    radial-gradient(circle at 12% 88%, rgba(5, 150, 105, 0.16), transparent 50%),
-    linear-gradient(135deg, #c6ded1 0%, #dcece3 50%, #bfd9cb 100%);
+    radial-gradient(circle at 85% 12%, rgba(52, 211, 153, 0.16), transparent 45%),
+    radial-gradient(circle at 12% 88%, rgba(5, 150, 105, 0.12), transparent 50%),
+    linear-gradient(135deg, #e4efe8 0%, #f1f7f3 50%, #dfece4 100%);
+}
 }
 
 /* Force Split Sidebar & Bento Grid Panels to use Warm Cream in Light Mode */
