@@ -273,4 +273,18 @@ body {
   background: rgba(200, 169, 110, 0.14);
   color: #d9be89;
   border-color: rgba(200, 169, 110, 0.35);
+  /* Upgrade your primary button and eyebrow text */
+.eyebrow {
+  color: #d4b475; /* Warm brass accent */
+}
+
+.btn.primary {
+  background: linear-gradient(135deg, #8ab882 0%, #689461 100%);
+  color: #0c120d;
+  box-shadow: 0 4px 15px rgba(125, 163, 118, 0.25);
+}
+
+.btn.primary:hover {
+  box-shadow: 0 6px 20px rgba(138, 184, 130, 0.4);
+}
 }
