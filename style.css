@@ -279,4 +279,23 @@ body {
   color: #d9be89;
   border-color: rgba(200, 169, 110, 0.35);
   /* Upgrade your primary button and eyebrow text */
+  .status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.82rem;
+  color: #d6e4d6;
+  background: rgba(125, 163, 118, 0.12);
+  border: 1px solid rgba(125, 163, 118, 0.25);
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  margin-bottom: 1.25rem;
+  }
+  .pulse-dot {
+  width: 8px;
+  height: 8px;
+  background-color: #7ee072;
+  border-radius: 50%;
+  box-shadow: 0 0 8px #7ee072;
+}
 }
