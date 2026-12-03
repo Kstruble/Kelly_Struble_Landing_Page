@@ -1,45 +1,38 @@
-document.addEventListener('DOMContentLoaded', () => {
-  // 1. Set current year in footer
-  const yearEl = document.getElementById('year');
-  if (yearEl) {
-    yearEl.textContent = new Date().getFullYear();
-  }
+// 5. Skills Category Filter
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const skillCards = document.querySelectorAll('#skills-certifications .skill-category');
 
-  // 2. Dark / Light Mode Toggle
-  const themeToggle = document.getElementById('theme-toggle');
+  if (filterBtns.length && skillCards.length) {
+    filterBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        // Update active button state
+        filterBtns.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
 
-  if (localStorage.getItem('theme') === 'light') {
-    document.body.classList.add('light-mode');
-    if (themeToggle) themeToggle.textContent = '☀️';
-  }
+        const selectedCategory = btn.getAttribute('data-filter');
 
-  if (themeToggle) {
-    themeToggle.addEventListener('click', () => {
-      document.body.classList.toggle('light-mode');
-      const isLight = document.body.classList.contains('light-mode');
-      themeToggle.textContent = isLight ? '☀️' : '🌙';
-      localStorage.setItem('theme', isLight ? 'light' : 'dark');
+        skillCards.forEach((card) => {
+          const cardCategory = card.getAttribute('data-category');
+          if (selectedCategory === 'all' || cardCategory === selectedCategory) {
+            card.style.display = '';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
     });
   }
 
-  // 3. Ambient Cursor Glow
-  document.addEventListener('mousemove', (e) => {
-    const x = (e.clientX / window.innerWidth) * 100;
-    const y = (e.clientY / window.innerHeight) * 100;
-    document.documentElement.style.setProperty('--mouse-x', `${x}%`);
-    document.documentElement.style.setProperty('--mouse-y', `${y}%`);
+  // 6. Smooth Scroll for Navigation Links
+  document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+    anchor.addEventListener('click', (e) => {
+      const targetId = anchor.getAttribute('href');
+      if (targetId.length > 1) {
+        const targetEl = document.querySelector(targetId);
+        if (targetEl) {
+          e.preventDefault();
+          targetEl.scrollIntoView({ behavior: 'smooth' });
+        }
+      }
+    });
   });
-
-  // 4. Contact Form Feedback
-  const contactForm = document.getElementById('contact-form');
-  const formStatus = document.getElementById('form-status');
-
-  if (contactForm && formStatus) {
-    contactForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const name = document.getElementById('name').value;
-      formStatus.textContent = `Thanks, ${name}! Your message has been received.`;
-      contactForm.reset();
-    });
-  }
-});
