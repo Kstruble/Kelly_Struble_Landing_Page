@@ -1,25 +1,19 @@
-// 1. Smooth Scroll-Reveal Animation
-const revealElements = document.querySelectorAll('.reveal');
+const themeToggle = document.getElementById('theme-toggle');
 
-const revealObserver = new IntersectionObserver(
-  (entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('active');
-        revealObserver.unobserve(entry.target); // Animate once
-      }
-    });
-  },
-  { threshold: 0.15 }
-);
+// 1. Load saved theme preference on startup
+if (localStorage.getItem('theme') === 'light') {
+  document.body.classList.add('light-mode');
+  if (themeToggle) themeToggle.textContent = '☀️';
+}
 
-revealElements.forEach((el) => revealObserver.observe(el));
-
-// 2. Ambient Cursor Glow
-document.addEventListener('mousemove', (e) => {
-  const x = (e.clientX / window.innerWidth) * 100;
-  const y = (e.clientY / window.innerHeight) * 100;
-
-  document.documentElement.style.setProperty('--mouse-x', `${x}%`);
-  document.documentElement.style.setProperty('--mouse-y', `${y}%`);
-});
+// 2. Toggle between Moody Dark Green and Light Mode
+if (themeToggle) {
+  themeToggle.addEventListener('click', () => {
+    document.body.classList.toggle('light-mode');
+    
+    const isLight = document.body.classList.contains('light-mode');
+    themeToggle.textContent = isLight ? '☀️' : '🌙';
+    
+    localStorage.setItem('theme', isLight ? 'light' : 'dark');
+  });
+}
