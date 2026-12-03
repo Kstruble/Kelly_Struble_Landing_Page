@@ -1,5 +1,5 @@
 :root {
-  /* Moody Dark Green Palette (Default) */
+  /* Moody Dark Green Palette */
   --bg-color: #07130e;
   --text-color: #e4ede8;
   --card-bg: rgba(14, 31, 24, 0.85);
@@ -10,8 +10,8 @@
   --glow-color: rgba(52, 211, 153, 0.08);
 }
 
+/* Optional: Soft Sage Light Mode */
 body.light-mode {
-  /* Soft Sage Light Mode (Optional Toggle) */
   --bg-color: #f2f7f4;
   --text-color: #0b2218;
   --card-bg: rgba(255, 255, 255, 0.9);
@@ -28,14 +28,10 @@ body.light-mode {
   padding: 0;
 }
 
-html {
-  scroll-behavior: smooth;
-}
-
 body {
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   background-color: var(--bg-color);
-  /* Subtle ambient forest spotlight + JS cursor glow */
+  /* Ambient forest spotlight + JS-driven cursor glow */
   background-image: 
     radial-gradient(600px circle at var(--mouse-x, 50%) var(--mouse-y, 20%), var(--glow-color), transparent 80%),
     radial-gradient(circle at 80% 10%, rgba(16, 185, 129, 0.06), transparent 40%);
@@ -45,7 +41,6 @@ body {
   transition: background-color 0.3s, color 0.3s;
 }
 
-/* Update Hero & Button contrast for dark green */
 .hero {
   text-align: center;
   padding: 5rem 1.5rem;
@@ -54,9 +49,12 @@ body {
   color: #ecfdf5;
 }
 
-.hero .btn {
-  background-color: var(--accent-color);
-  color: #042f2e;
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 2rem;
+  backdrop-filter: blur(10px);
 }
 
 .btn {
@@ -69,4 +67,10 @@ body {
   font-weight: 700;
   border: none;
   cursor: pointer;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.btn:hover {
+  background-color: var(--accent-hover);
+  transform: translateY(-2px);
 }
