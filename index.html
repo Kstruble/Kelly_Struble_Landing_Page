@@ -1,82 +1,95 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Kelly Struble | IT Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header>
-    <nav class="navbar">
-      <div class="logo">Kelly Struble</div>
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-        <li><button id="theme-toggle" aria-label="Toggle Dark Mode">🌙</button></li>
-      </ul>
-    </nav>
+  <!-- Floating Navigation -->
+  <nav class="navbar">
+    <div class="logo">KS<span>.</span></div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <header id="home" class="hero">
+    <div class="hero-content reveal">
+      <p class="eyebrow">IT & Systems Portfolio</p>
+      <h1>Building reliable systems with clean, modern design.</h1>
+      <p class="subtitle">
+        Focused on infrastructure, automation, and user-centric web experiences.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn primary">View Work</a>
+        <a href="#contact" class="btn secondary">Get in Touch</a>
+      </div>
+    </div>
   </header>
 
+  <!-- Projects Section -->
   <main>
-    <section id="hero" class="hero">
-      <h1>Hi, I'm Kelly Struble</h1>
-      <p>IT Professional | Systems &amp; Network Enthusiast | Problem Solver</p>
-      <a href="#projects" class="btn">View My Work</a>
-    </section>
-
-    <section id="about" class="container">
-      <h2>About Me</h2>
-      <p>
-        Welcome to my IT portfolio. I specialize in troubleshooting, system administration, 
-        network security, and building reliable technical solutions. Explore my featured 
-        projects and technical certifications below.
-      </p>
-    </section>
-
-    <section id="skills" class="container">
-      <h2>Technical Skills</h2>
-      <div class="skills-grid">
-        <div class="skill-card">Networking (TCP/IP, DNS, DHCP)</div>
-        <div class="skill-card">Operating Systems (Windows, Linux)</div>
-        <div class="skill-card">Cloud &amp; Virtualization (AWS, VMware)</div>
-        <div class="skill-card">Scripting &amp; Web (HTML, CSS, JS, Python)</div>
-      </div>
-    </section>
-
-    <section id="projects" class="container">
-      <h2>Featured Projects</h2>
-      <div class="projects-grid">
-        <article class="project-card">
-          <h3>Home Lab Network Setup</h3>
-          <p>Configured a virtualized home lab environment with Active Directory, pfSense firewall, and automated backups.</p>
-          <a href="#" class="project-link">View Documentation →</a>
+    <section id="projects" class="section">
+      <h2 class="section-title reveal">Featured Projects</h2>
+      <div class="grid">
+        <article class="card reveal">
+          <span class="tag">Infrastructure</span>
+          <h3>Automated Server Monitor</h3>
+          <p>Lightweight Python and bash scripting solution for tracking uptime and alerting on system anomalies.</p>
+          <a href="#" class="card-link">Explore Project →</a>
         </article>
-        <article class="project-card">
-          <h3>Automated System Health Script</h3>
-          <p>Created a cross-platform monitoring script to track CPU, memory, and disk usage with automated email alerts.</p>
-          <a href="#" class="project-link">View Repository →</a>
+
+        <article class="card reveal">
+          <span class="tag">Web Development</span>
+          <h3>Internal Helpdesk Portal</h3>
+          <p>Streamlined ticketing interface designed to reduce resolution times and organize IT documentation.</p>
+          <a href="#" class="card-link">Explore Project →</a>
+        </article>
+
+        <article class="card reveal">
+          <span class="tag">Security</span>
+          <h3>Network Audit Dashboard</h3>
+          <p>Visual overview of local subnet traffic, open ports, and automated vulnerability scanning reports.</p>
+          <a href="#" class="card-link">Explore Project →</a>
         </article>
       </div>
     </section>
 
-    <section id="contact" class="container">
-      <h2>Get In Touch</h2>
-      <p>Interested in collaborating or discussing IT opportunities? Send a message below.</p>
-      <form id="contact-form">
-        <input type="text" id="name" placeholder="Your Name" required>
-        <input type="email" id="email" placeholder="Your Email" required>
-        <textarea id="message" rows="4" placeholder="Your Message" required></textarea>
-        <button type="submit" class="btn">Send Message</button>
-      </form>
-      <p id="form-status" class="status-msg"></p>
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="about-box reveal">
+        <h2 class="section-title">About Me</h2>
+        <p>
+          I specialize in bridging the gap between complex IT operations and intuitive front-end interfaces. Whether configuring networks, automating workflows, or building landing pages, I focus on clarity, security, and maintainability.
+        </p>
+        <div class="skills-list">
+          <span>Linux / Bash</span>
+          <span>Networking</span>
+          <span>HTML / CSS / JS</span>
+          <span>Python</span>
+          <span>Cloud Infrastructure</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+      <div class="reveal">
+        <h2 class="section-title">Let's Connect</h2>
+        <p>Interested in collaborating or discussing IT opportunities?</p>
+        <a href="mailto:hello@example.com" class="btn primary">Say Hello</a>
+      </div>
     </section>
   </main>
 
   <footer>
-    <p>&copy; <span id="year"></span> Kelly Struble. Hosted on GitHub Pages.</p>
+    <p>© 2026 Kelly Struble. Built with HTML, CSS & JavaScript.</p>
   </footer>
 
   <script src="script.js"></script>
