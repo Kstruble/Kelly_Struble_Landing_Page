@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Moody Moss Background</title>
+  <title>Kelly Struble</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,10 +12,94 @@
   <div class="grain-overlay"></div>
   <canvas id="spore-canvas"></canvas>
 
-  <!-- Your page content goes inside here -->
-  <main class="content">
-    <h1>Your Content Here</h1>
+  <!-- Navigation -->
+  <header class="navbar">
+    <a href="#" class="logo">Kelly Struble</a>
+    <nav class="nav-links" id="nav-links">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#contact" class="nav-cta">Get in Touch</a>
+    </nav>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Hero Section -->
+    <section class="hero reveal">
+      <div class="glass-card hero-card">
+        <span class="eyebrow">Welcome</span>
+        <h1>Thoughtful craft rooted in clarity &amp; depth.</h1>
+        <p class="subtitle">
+          A clean, atmospheric space to showcase projects, ideas, and creative work—built from the ground up.
+        </p>
+        <div class="hero-actions">
+          <a href="#work" class="btn btn-primary">Explore Work</a>
+          <a href="#about" class="btn btn-secondary">Learn More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section reveal">
+      <div class="glass-card split-card">
+        <div>
+          <span class="eyebrow">About</span>
+          <h2>Intentional design with room to breathe.</h2>
+        </div>
+        <p>
+          Replace this text with a short bio or mission statement. Describe what you build, what inspires your work, or what visitors can expect when collaborating with you.
+        </p>
+      </div>
+    </section>
+
+    <!-- Featured Work / Highlights Grid -->
+    <section id="work" class="section reveal">
+      <div class="section-header">
+        <span class="eyebrow">Selected Highlights</span>
+        <h2>Featured Projects</h2>
+      </div>
+      <div class="card-grid">
+        <article class="glass-card project-card">
+          <span class="card-tag">01 / Design</span>
+          <h3>Project One</h3>
+          <p>Brief overview of your first featured project, creative concept, or area of focus.</p>
+          <a href="#" class="text-link">View details &rarr;</a>
+        </article>
+
+        <article class="glass-card project-card">
+          <span class="card-tag">02 / Development</span>
+          <h3>Project Two</h3>
+          <p>Highlight a key problem solved, tools used, or the story behind this piece of work.</p>
+          <a href="#" class="text-link">View details &rarr;</a>
+        </article>
+
+        <article class="glass-card project-card">
+          <span class="card-tag">03 / Creative</span>
+          <h3>Project Three</h3>
+          <p>Share another standout initiative, case study, or ongoing experiment you want visitors to see.</p>
+          <a href="#" class="text-link">View details &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Call to Action / Contact -->
+    <section id="contact" class="section reveal">
+      <div class="glass-card cta-card">
+        <span class="eyebrow">Connect</span>
+        <h2>Have an idea or project in mind?</h2>
+        <p>Reach out to start a conversation or collaborate on something new.</p>
+        <a href="mailto:hello@example.com" class="btn btn-primary">Say Hello</a>
+      </div>
+    </section>
   </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Kelly Struble. All rights reserved.</p>
+  </footer>
 
   <script src="script.js"></script>
 </body>
