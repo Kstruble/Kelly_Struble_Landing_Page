@@ -1,104 +1,109 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kelly Struble</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kelly Struble | IT Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- Atmospheric layers -->
-  <div class="moss-backdrop"></div>
-  <div class="grain-overlay"></div>
-  <canvas id="spore-canvas"></canvas>
-
-  <!-- Navigation -->
   <header class="navbar">
-    <a href="#" class="logo">Kelly Struble</a>
-    <nav class="nav-links" id="nav-links">
-      <a href="#about">About</a>
-      <a href="#work">Work</a>
-      <a href="#contact" class="nav-cta">Get in Touch</a>
-    </nav>
-    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
-      <span></span>
-      <span></span>
-    </button>
+    <div class="container nav-content">
+      <a href="#hero" class="logo">Kelly Struble</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
-  <!-- Main Content -->
   <main>
     <!-- Hero Section -->
-    <section class="hero reveal">
-      <div class="glass-card hero-card">
-        <span class="eyebrow">Welcome</span>
-        <h1>Thoughtful craft rooted in clarity &amp; depth.</h1>
+    <section id="hero" class="hero">
+      <div class="container">
+        <p class="eyebrow">IT Professional & Problem Solver</p>
+        <h1>Building reliable systems and intuitive web experiences.</h1>
         <p class="subtitle">
-          A clean, atmospheric space to showcase projects, ideas, and creative work—built from the ground up.
+          Focused on IT infrastructure, troubleshooting, and modern front-end development.
         </p>
         <div class="hero-actions">
-          <a href="#work" class="btn btn-primary">Explore Work</a>
-          <a href="#about" class="btn btn-secondary">Learn More</a>
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-secondary">Get in Touch</a>
         </div>
       </div>
     </section>
 
     <!-- About Section -->
     <section id="about" class="section reveal">
-      <div class="glass-card split-card">
-        <div>
-          <span class="eyebrow">About</span>
-          <h2>Intentional design with room to breathe.</h2>
-        </div>
+      <div class="container">
+        <h2>About Me</h2>
         <p>
-          Replace this text with a short bio or mission statement. Describe what you build, what inspires your work, or what visitors can expect when collaborating with you.
+          I bridge the gap between technical support and web development. Whether resolving complex system issues or building responsive interfaces, I focus on clarity, efficiency, and user-centered solutions.
         </p>
       </div>
     </section>
 
-    <!-- Featured Work / Highlights Grid -->
-    <section id="work" class="section reveal">
-      <div class="section-header">
-        <span class="eyebrow">Selected Highlights</span>
-        <h2>Featured Projects</h2>
-      </div>
-      <div class="card-grid">
-        <article class="glass-card project-card">
-          <span class="card-tag">01 / Design</span>
-          <h3>Project One</h3>
-          <p>Brief overview of your first featured project, creative concept, or area of focus.</p>
-          <a href="#" class="text-link">View details &rarr;</a>
-        </article>
-
-        <article class="glass-card project-card">
-          <span class="card-tag">02 / Development</span>
-          <h3>Project Two</h3>
-          <p>Highlight a key problem solved, tools used, or the story behind this piece of work.</p>
-          <a href="#" class="text-link">View details &rarr;</a>
-        </article>
-
-        <article class="glass-card project-card">
-          <span class="card-tag">03 / Creative</span>
-          <h3>Project Three</h3>
-          <p>Share another standout initiative, case study, or ongoing experiment you want visitors to see.</p>
-          <a href="#" class="text-link">View details &rarr;</a>
-        </article>
+    <!-- Skills Section -->
+    <section id="skills" class="section section-alt reveal">
+      <div class="container">
+        <h2>Core Competencies</h2>
+        <div class="grid-3">
+          <div class="card">
+            <h3>IT Support & Systems</h3>
+            <p>Hardware diagnostics, network troubleshooting, Active Directory, and user support.</p>
+          </div>
+          <div class="card">
+            <h3>Web Development</h3>
+            <p>HTML5, CSS3, JavaScript, responsive design, and Git version control.</p>
+          </div>
+          <div class="card">
+            <h3>Security & Operations</h3>
+            <p>System hardening, documentation, workflow automation, and incident response.</p>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- Call to Action / Contact -->
-    <section id="contact" class="section reveal">
-      <div class="glass-card cta-card">
-        <span class="eyebrow">Connect</span>
-        <h2>Have an idea or project in mind?</h2>
-        <p>Reach out to start a conversation or collaborate on something new.</p>
-        <a href="mailto:hello@example.com" class="btn btn-primary">Say Hello</a>
+    <!-- Projects Section -->
+    <section id="projects" class="section reveal">
+      <div class="container">
+        <h2>Featured Projects</h2>
+        <div class="grid-2">
+          <article class="card project-card">
+            <h3>IT Portfolio Landing Page</h3>
+            <p>A responsive, lightweight personal portfolio built with vanilla HTML, CSS, and JavaScript.</p>
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+          </article>
+          <article class="card project-card">
+            <h3>Home Lab & Network Setup</h3>
+            <p>Configured virtualized environments, firewall rules, and automated backup routines.</p>
+            <span class="tag">Networking</span>
+            <span class="tag">Virtualization</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt reveal">
+      <div class="container contact-box">
+        <h2>Let's Connect</h2>
+        <p>Open to IT roles, collaborations, and technical discussions.</p>
+        <a href="mailto:your.email@example.com" class="btn btn-primary">Email Me</a>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <p>&copy; <span id="year"></span> Kelly Struble. All rights reserved.</p>
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Kelly Struble. Built with clean code.</p>
+    </div>
   </footer>
 
   <script src="script.js"></script>
