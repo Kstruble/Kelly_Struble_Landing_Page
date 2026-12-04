@@ -1,178 +1,64 @@
-:root {
-  --bg-card: #1e293b;
-  --bg-tag: #0f172a;
-  --text-main: #f8fafc;
-  --text-muted: #94a3b8;
-  --accent: #38bdf8;
-  --border-color: #334155;
-}
-
-.portfolio-section {
-  padding: 4rem 1.5rem;
-  color: var(--text-main);
-}
-
-.portfolio-section .container {
-  max-width: 1000px;
-  margin: 0 auto;
-}
-
-.section-title {
-  font-size: 2rem;
-  margin-bottom: 2rem;
-  text-align: center;
-}
-
-.subsection-title {
-  font-size: 1.4rem;
-  margin: 3rem 0 1.25rem;
-  color: var(--text-main);
-}
-
-/* Skills Layout */
-.skills-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 1.5rem;
-}
-
-.skill-card {
-  background: var(--bg-card);
-  border: 1px solid var(--border-color);
-  border-radius: 10px;
-  padding: 1.5rem;
-}
-
-.skill-card h3 {
-  font-size: 1.15rem;
-  margin-top: 0;
-  margin-bottom: 1rem;
-  color: var(--accent);
-}
-
-.skill-tags {
-  list-style: none;
-  padding: 0;
+* {
   margin: 0;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-.skill-tags li {
-  background: var(--bg-tag);
-  border: 1px solid var(--border-color);
-  padding: 0.35rem 0.75rem;
-  border-radius: 6px;
-  font-size: 0.875rem;
+body, html {
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;
+  background-color: #0b110d; /* Deep shadow green fallback */
+  color: #e2e8e0;
+  font-family: system-ui, -apple-system, sans-serif;
 }
 
-/* Certifications Layout */
-.certs-grid {
+/* Layered organic moss gradients + vignette */
+.moss-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: -3;
+  background: 
+    radial-gradient(circle at 20% 25%, rgba(58, 79, 55, 0.45) 0%, transparent 55%),
+    radial-gradient(circle at 80% 75%, rgba(36, 54, 41, 0.55) 0%, transparent 60%),
+    radial-gradient(circle at 50% 50%, #19261d 0%, #090e0b 100%);
+  animation: breathe 16s ease-in-out infinite alternate;
+}
+
+/* Subtle organic noise texture for a tactile, moody feel */
+.grain-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  opacity: 0.04;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+}
+
+/* Canvas for floating forest spores */
+#spore-canvas {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* Slow ambient light shift */
+@keyframes breathe {
+  0% {
+    transform: scale(1);
+    filter: brightness(0.95);
+  }
+  100% {
+    transform: scale(1.06);
+    filter: brightness(1.08);
+  }
+}
+
+/* Demo content styling */
+.content {
+  min-height: 100vh;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 1.25rem;
-}
-
-.cert-card {
-  display: flex;
-  align-items: flex-start;
-  gap: 1rem;
-  background: var(--bg-card);
-  border: 1px solid var(--border-color);
-  border-radius: 10px;
-  padding: 1.25rem;
-  transition: transform 0.2s ease, border-color 0.2s ease;
-}
-
-.cert-card:hover {
-  transform: translateY(-2px);
-  border-color: var(--accent);
-}
-
-.cert-badge {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  background: rgba(56, 189, 248, 0.15);
-  color: var(--accent);
-  font-weight: bold;
-  flex-shrink: 0;
-}
-
-.cert-info h4 {
-  margin: 0 0 0.25rem;
-  font-size: 1.05rem;
-}
-
-.cert-issuer {
-  margin: 0 0 0.5rem;
-  font-size: 0.875rem;
-  color: var(--text-muted);
-}
-
-.cert-link {
-  font-size: 0.85rem;
-  color: var(--accent);
-  text-decoration: none;
-  font-weight: 500;
-}
-
-.cert-link:hover {
-  text-decoration: underline;
-}
-/* Skills & Certifications Add-on */
-.tag-group {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-  margin-top: 0.75rem;
-}
-
-.subsection-heading {
-  margin: 2.5rem 0 1rem;
-  font-size: 1.25rem;
-}
-
-.cert-card {
-  display: flex;
-  align-items: flex-start;
-  gap: 1rem;
-}
-
-.cert-badge {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 32px;
-  height: 32px;
-  border-radius: 50%;
-  background: rgba(128, 128, 128, 0.15);
-  font-weight: bold;
-  flex-shrink: 0;
-}
-
-.cert-info h4 {
-  margin: 0 0 0.25rem;
-}
-
-.cert-issuer {
-  margin: 0 0 0.5rem;
-  font-size: 0.875rem;
-  opacity: 0.75;
-}
-
-.cert-link {
-  font-size: 0.875rem;
-  font-weight: 500;
-  text-decoration: none;
-  color: inherit;
-  border-bottom: 1px solid currentColor;
-}
-
-.cert-link:hover {
-  opacity: 0.8;
+  place-items: center;
+  padding: 2rem;
 }
